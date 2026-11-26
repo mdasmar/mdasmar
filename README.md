@@ -3,12 +3,6 @@
 <h3 align="center">Computer Science Undergraduate | Building Intelligent Applications</h3>
 
 <p align="center">
-  <a href="https://github.com/mdasmar">
-    <img src="https://komarev.com/ghpvc/?username=mdasmar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/md-asmar-03b963401">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
@@ -24,11 +18,11 @@
 
 ## 🚀 About Me
 
-🎓 I'm a **B.Tech Computer Science and Engineering undergraduate at KIIT – Kalinga Institute of Industrial Technology**.
+🎓 I'm a **B.Tech CSE undergraduate at KIIT Bhubaneswar**.
 
-🤖 I'm passionate about **Artificial Intelligence, Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI**.
+🤖 I'm passionate about **, Large Language Models, Agentic AI Systems, Machine Learning and Software Development**.
 
-💡 I enjoy developing AI-powered applications that combine intelligent information retrieval, conversational interfaces, and practical automation to solve real-world problems.
+💡 I enjoy developing Intelligent applications that solve real-world problems.
 
 🧠 I've completed hands-on AI/ML training involving machine learning algorithms, NLP, data preprocessing, feature engineering, and model evaluation.
 
@@ -49,23 +43,11 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-### 🤖 AI, Machine Learning & Generative AI
-
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/NLP-FF9800?style=for-the-badge" alt="NLP" />
-  <img src="https://img.shields.io/badge/AI%20Agents-6A1B9A?style=for-the-badge" alt="AI Agents" />
-</p>
-
-**Technologies:** Azure OpenAI · Google Gemini · LangChain · LangGraph · Hugging Face · Sentence Transformers · Scikit-learn
-
 ### 🧰 Frameworks & Libraries
 
 <p>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-6A1B9A?style=for-the-badge" alt="LangGraph" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
