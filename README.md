@@ -2,11 +2,11 @@
 <h1 align="center">Hi 👋, I'm Md Asmar</h1>
 
 <h3 align="center">
-  Computer Science Undergraduate | Agentic AI Developer | Aspiring Software Engineer
+  Computer Science Undergraduate | Agentic AI Developer
 </h3>
 
 <p align="center">
-  Building Intelligent Systems • Exploring AI • Engineering Solutions
+  Building Intelligent Systems • Exploring AI 
 </p>
 
 <p align="center">
@@ -45,7 +45,6 @@ My interests lie at the intersection of **Artificial Intelligence, Agentic AI, L
 - Retrieval-Augmented Generation (RAG)
 - Machine Learning & Natural Language Processing
 - Backend Development & API Engineering
-- Software Engineering & System Design
 
 ---
 
@@ -110,36 +109,13 @@ My interests lie at the intersection of **Artificial Intelligence, Agentic AI, L
 
 ---
 
-## 📂 Featured Projects
-
-<!--
-Add your actual projects using the following format.
-
-### Project Name
-Brief description of the project and the problem it solves.
-
-- Tech Stack: Python, LangGraph, FastAPI
-- Key Features: Mention the main functionalities.
-- Repository: Add GitHub repository link.
-- Live Demo: Add deployment link if available.
--->
+## 📂 Projects
 
 <p align="center">
   <a href="https://github.com/mdasmar?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
-
----
-
-## 🏆 Certifications
-
-<!--
-Add your verified certifications here.
-
-- Certification Name — Issuing Organization
-- Credential Link
--->
 
 ---
 
@@ -151,7 +127,6 @@ Add your verified certifications here.
 - Retrieval-Augmented Generation pipelines
 - Data Structures and Algorithms
 - Scalable backend development
-- Software Engineering fundamentals
 
 ---
 
